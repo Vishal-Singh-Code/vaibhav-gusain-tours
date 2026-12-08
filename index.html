@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- =====================================================================
+         [EDIT HERE] BUSINESS NAME & PAGE TITLE
+         ===================================================================== -->
+    <title>The Vaibhav Gusain Tour & Travels | Delhi & Dehradun to All India Cab & Tour Services</title>
+    <link rel="icon" href="logo.jpeg" type="image/jpeg">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Tailwind Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#071326',
+                            900: '#0B1D3A',
+                            800: '#132D56',
+                            700: '#1E427A',
+                        },
+                        gold: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-gold-500 selection:text-white">
+
+    <!-- =========================================================================
+         TOP ANNOUNCEMENT & QUICK CONTACT BAR
+         ========================================================================= -->
+    <div class="bg-navy-950 text-slate-300 text-xs sm:text-sm py-2.5 border-b border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+            <!-- [EDIT HERE] Top Bar Contact Info -->
+            <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+                <a href="tel:+918920727244" class="hover:text-gold-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-gold-500"></i>
+                    <span>+91 89207 27244</span>
+                </a>
+                <span class="hidden sm:inline-flex items-center gap-1.5 text-slate-300">
+                    <i class="fa-solid fa-route text-gold-500"></i>
+                    <span>Pickup: Delhi & Dehradun &bull; Destinations: All Over India</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="hidden lg:inline text-slate-400"><i class="fa-regular fa-clock text-gold-500 mr-1"></i> 24/7 Outstation, Airport & All-India Tour Cabs</span>
+                <div class="flex items-center gap-3 text-slate-400">
+                    <a href="#" data-whatsapp-chat aria-label="WhatsApp" class="hover:text-emerald-400 transition flex items-center gap-1 text-emerald-400 font-medium">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span class="text-xs">WhatsApp Us</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         STICKY NAVIGATION HEADER WITH UPLOADED LOGO (1.jpeg)
+         ========================================================================= -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Brand Logo (1.jpeg) & Brand Name -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="h-14 w-auto rounded-xl bg-white p-1 border border-slate-200/80 shadow-sm flex items-center justify-center shrink-0 overflow-hidden">
+                        <img src="logo.jpeg" alt="The Vaibhav Gusain Tour & Travels Logo" class="h-12 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/120x60/ffffff/0B1D3A?text=VG+Travels';">
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-sm sm:text-lg tracking-tight text-navy-900 block leading-tight">
+                            THE VAIBHAV GUSAIN
+                        </span>
+                        <span class="text-[10px] sm:text-xs font-bold tracking-[0.16em] text-emerald-700 uppercase block mt-0.5">
+                            Tour & Travels
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-700">
+                    <a href="#home" class="hover:text-navy-900 hover:underline decoration-gold-500 decoration-2 underline-offset-8 transition">Home</a>
+                    <a href="#fleet" class="hover:text-navy-900 hover:underline decoration-gold-500 decoration-2 underline-offset-8 transition">5 & 7 Seater Cars</a>
+                    <a href="#routes" class="hover:text-navy-900 hover:underline decoration-gold-500 decoration-2 underline-offset-8 transition">All-India Destinations</a>
+                    <a href="#services" class="hover:text-navy-900 hover:underline decoration-gold-500 decoration-2 underline-offset-8 transition">Services</a>
+                    <a href="#contact" class="hover:text-navy-900 hover:underline decoration-gold-500 decoration-2 underline-offset-8 transition">Book / Contact</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-md hover:shadow-lg transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Book Cab Now</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">Home</a>
+            <a href="#fleet" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">5 & 7 Seater Cars</a>
+            <a href="#routes" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">All-India Destinations</a>
+            <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">Services & Why Us</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">Book / Contact</a>
+            <div class="pt-2">
+                <a href="#contact" class="mobile-nav-link block w-full text-center px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base shadow-sm">
+                    <i class="fa-brands fa-whatsapp mr-1.5"></i> Book on WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         HERO SECTION + INSTANT WHATSAPP CAB & ALL-INDIA ROUTE BOOKING WIDGET
+         ========================================================================= -->
+    <section id="home" class="relative bg-navy-900 text-white overflow-hidden">
+        <!-- [IMAGE PLACEHOLDER 1]: HERO BANNER BACKGROUND -->
+        <div class="absolute inset-0 bg-navy-950">
+            <!-- Hero Background Photo -->
+            <img src="hero.png"
+                alt="Scenic Himalayan highway tour from Delhi and Dehradun"
+                class="w-full h-full object-cover object-center opacity-45"
+                onerror="this.style.display='none';">
+
+            <!-- Left-to-Right Navy Gradient Overlay (keeps left headline crisp) -->
+            <div class="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-900/85 to-navy-900/40"></div>
+        </div>
+
+        <!-- Hero Content Container -->
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 lg:pt-24 lg:pb-28">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-gold-400 text-xs sm:text-sm font-medium mb-5 backdrop-blur-sm">
+                    <i class="fa-solid fa-earth-asia"></i>
+                    <span>Pickup from Delhi or Dehradun &bull; Travel Anywhere Across India</span>
+                </div>
+                
+                <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-5">
+                    From <span class="text-gold-400">Delhi & Dehradun</span> to Every Corner of India.
+                </h1>
+                
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
+                    Book sanitized <strong>5-Seater Sedans</strong> & <strong>7-Seater SUVs</strong> with <strong>The Vaibhav Gusain Tour & Travels</strong> for One-Way drops, Round Trips, Airport Transfers, and Outstation Tours to any city across India.
+                </p>
+            </div>
+
+            <!-- Instant Cab Booking Box (Source: Delhi or Dehradun -> Destination: All Over India) -->
+            <div class="bg-white rounded-2xl p-5 sm:p-7 shadow-2xl border border-slate-200/60 text-slate-800 max-w-6xl">
+                <form id="hero-search-form" class="space-y-4">
+                    <!-- Top Row: Trip Type Toggle Pills (One-Way vs Round Trip) -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-100">
+                        <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200">
+                            <button type="button" data-hero-triptype="One-Way Trip" class="hero-triptype-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-navy-900 text-white shadow-sm transition">
+                                One-Way Trip
+                            </button>
+                            <button type="button" data-hero-triptype="Round Trip" class="hero-triptype-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-navy-900 transition">
+                                Round Trip
+                            </button>
+                        </div>
+                        <input type="hidden" id="hero-trip-type" value="One-Way Trip">
+
+                        <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-lg border border-emerald-200">
+                            <i class="fa-brands fa-whatsapp mr-1"></i> Instant Quote & Booking on WhatsApp
+                        </span>
+                    </div>
+
+                    <!-- Bottom Row: Source (Delhi / Dehradun), All-India Destination, Car (5/7 Seater), Date & Submit -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-end">
+                        <!-- Source City: Strictly Delhi or Dehradun -->
+                        <div class="lg:col-span-3">
+                            <label for="hero-pickup" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+                                <i class="fa-solid fa-circle-dot text-emerald-600 mr-1"></i> Source (Delhi / Dehradun)
+                            </label>
+                            <select id="hero-pickup" class="w-full px-3.5 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-gold-500">
+                                <option value="Delhi (Delhi NCR / IGI Airport)">Delhi (Delhi NCR / IGI Airport)</option>
+                                <option value="Dehradun (City / Jolly Grant Airport)">Dehradun (City / Jolly Grant Airport)</option>
+                            </select>
+                        </div>
+
+                        <!-- Destination City: Searchable All-India Cities Input -->
+                        <div class="lg:col-span-3">
+                            <label for="hero-destination" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+                                <i class="fa-solid fa-location-dot text-gold-600 mr-1"></i> Destination (All India)
+                            </label>
+                            <input type="text" id="hero-destination" list="india-cities" required placeholder="Type or select any Indian city..." class="w-full px-3.5 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-gold-500">
+                        </div>
+
+                        <!-- Car Option: 5-Seater vs 7-Seater -->
+                        <div class="lg:col-span-2">
+                            <label for="hero-car" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+                                <i class="fa-solid fa-car text-gold-600 mr-1"></i> Car Option
+                            </label>
+                            <select id="hero-car" class="w-full px-3 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-gold-500">
+                                <option value="5-Seater Sedan (Dzire / Etios)">5-Seater Sedan</option>
+                                <option value="7-Seater SUV (Innova / Ertiga)">7-Seater SUV</option>
+                            </select>
+                        </div>
+
+                        <!-- Travel Date -->
+                        <div class="lg:col-span-2">
+                            <label for="hero-date" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+                                <i class="fa-regular fa-calendar text-gold-600 mr-1"></i> Travel Date
+                            </label>
+                            <input type="date" id="hero-date" required class="w-full px-3 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-gold-500">
+                        </div>
+
+                        <!-- Submit to WhatsApp -->
+                        <div class="lg:col-span-2">
+                            <button type="submit" class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md hover:shadow-lg transition flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Book Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         OUR FLEET SECTION: 5-SEATER SEDAN & 7-SEATER SUV OPTIONS
+         ========================================================================= -->
+    <section id="fleet" class="py-20 bg-white border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold-600 font-bold text-xs uppercase tracking-widest block mb-2">Well-Maintained Hill-Ready Vehicles</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900">Choose Your Car Option</h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Clean, air-conditioned cabs driven by experienced hill-route chauffeurs for Delhi NCR & Uttarakhand travel.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                
+                <!-- ==================== CAR OPTION 1: 5-SEATER SEDAN ==================== -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+                    <!-- [IMAGE PLACEHOLDER]: Replace inner div with <img src="5-seater-sedan.jpg" alt="5 Seater Sedan" class="w-full h-60 object-cover"> -->
+                    <div class="relative h-60 bg-gradient-to-br from-slate-100 to-slate-200 border-b border-slate-200 p-4 flex flex-col items-center justify-center text-center">
+                        <!-- <div class="w-full h-full border-2 border-dashed border-slate-300 rounded-xl flex flex-col items-center justify-center p-4">
+                            <i class="fa-solid fa-car-side text-4xl text-slate-400 mb-2"></i>
+                            <span class="text-xs font-bold text-slate-600">5-Seater Car Photo Placeholder</span>
+                            <span class="text-[11px] text-slate-400 mt-0.5">Swift Dzire / Etios / Hyundai Aura (800&times;500px)</span>
+                        </div> -->
+                        <img src="5_seater.png" 
+                         alt="5-Seater Swift Dzire Sedan - The Vaibhav Gusain Tour & Travels" 
+                         class="w-full h-full object-cover object-center transform hover:scale-105 transition duration-500">
+                        
+                        <span class="absolute top-6 left-6 px-3.5 py-1 rounded-full bg-navy-900 text-white text-xs font-bold shadow">
+                            5-Seater Sedan
+                        </span>
+                    </div>
+
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col">
+                        <div class="flex justify-between items-start gap-2 mb-2">
+                            <h3 class="font-display text-2xl font-bold text-navy-900">5-Seater Comfort Sedan</h3>
+                        </div>
+                        <p class="text-xs font-semibold text-gold-600 uppercase tracking-wider mb-4">
+                            Swift Dzire &bull; Toyota Etios &bull; Hyundai Aura
+                        </p>
+
+                        <!-- Specs Badges -->
+                        <div class="grid grid-cols-3 gap-2 mb-5 text-center">
+                            <div class="p-2.5 rounded-xl bg-white border border-slate-200/80">
+                                <i class="fa-solid fa-users text-navy-800 text-sm mb-1 block"></i>
+                                <span class="text-xs font-bold text-slate-700">4 Pax + Driver</span>
+                            </div>
+                            <div class="p-2.5 rounded-xl bg-white border border-slate-200/80">
+                                <i class="fa-solid fa-suitcase-rolling text-navy-800 text-sm mb-1 block"></i>
+                                <span class="text-xs font-bold text-slate-700">2–3 Bags</span>
+                            </div>
+                            <div class="p-2.5 rounded-xl bg-white border border-slate-200/80">
+                                <i class="fa-solid fa-snowflake text-navy-800 text-sm mb-1 block"></i>
+                                <span class="text-xs font-bold text-slate-700">Full AC</span>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
+                            Ideal for couples, solo business travelers, and small families looking for budget-friendly One-Way drops or Round Trips starting from Delhi or Dehradun to any city across India.
+                        </p>
+
+                        <div class="pt-4 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
+                            <button type="button" onclick="selectCarAndScroll('5-Seater Sedan (Dzire / Etios)')" class="flex-1 py-3 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs sm:text-sm transition text-center">
+                                Choose Date & Trip Type
+                            </button>
+                            <button type="button" onclick="quickBookCarOnWhatsApp('5-Seater Sedan (Dzire / Etios)')" class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-1.5 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Book 5-Seater</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== CAR OPTION 2: 7-SEATER SUV ==================== -->
+                <div class="bg-slate-50 rounded-2xl border-2 border-gold-400/70 overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <!-- [IMAGE PLACEHOLDER]: Replace inner div with <img src="7-seater-suv.jpg" alt="7 Seater SUV" class="w-full h-60 object-cover"> -->
+                    <div class="relative h-60 bg-gradient-to-br from-slate-100 to-slate-200 border-b border-slate-200 p-4 flex flex-col items-center justify-center text-center">
+                        <!-- <div class="w-full h-full border-2 border-dashed border-slate-300 rounded-xl flex flex-col items-center justify-center p-4">
+                            <i class="fa-solid fa-van-shuttle text-4xl text-slate-400 mb-2"></i>
+                            <span class="text-xs font-bold text-slate-600">7-Seater SUV / MUV Photo Placeholder</span>
+                            <span class="text-[11px] text-slate-400 mt-0.5">Innova Crysta / Maruti Ertiga / XL6 (800&times;500px)</span>
+                        </div> -->
+                        <img src="7_seater.png" 
+                         alt="5-Seater Swift Dzire Sedan - The Vaibhav Gusain Tour & Travels" 
+                         class="w-full h-full object-cover object-center transform hover:scale-105 transition duration-500">
+                        <span class="absolute top-6 left-6 px-3.5 py-1 rounded-full bg-navy-900 text-white text-xs font-bold shadow">
+                            7-Seater SUV / MUV
+                        </span>
+                        <span class="absolute top-6 right-6 px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-[11px] font-extrabold shadow">
+                            Best for Hills
+                        </span>
+                    </div>
+
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col">
+                        <div class="flex justify-between items-start gap-2 mb-2">
+                            <h3 class="font-display text-2xl font-bold text-navy-900">7-Seater Family SUV</h3>
+                        </div>
+                        <p class="text-xs font-semibold text-gold-600 uppercase tracking-wider mb-4">
+                            Toyota Innova Crysta &bull; Maruti Ertiga &bull; XL6
+                        </p>
+
+                        <!-- Specs Badges -->
+                        <div class="grid grid-cols-3 gap-2 mb-5 text-center">
+                            <div class="p-2.5 rounded-xl bg-white border border-slate-200/80">
+                                <i class="fa-solid fa-users text-navy-800 text-sm mb-1 block"></i>
+                                <span class="text-xs font-bold text-slate-700">6–7 Pax + Driver</span>
+                            </div>
+                            <div class="p-2.5 rounded-xl bg-white border border-slate-200/80">
+                                <i class="fa-solid fa-suitcase-rolling text-navy-800 text-sm mb-1 block"></i>
+                                <span class="text-xs font-bold text-slate-700">4–5 Bags + Carrier</span>
+                            </div>
+                            <div class="p-2.5 rounded-xl bg-white border border-slate-200/80">
+                                <i class="fa-solid fa-mountain text-navy-800 text-sm mb-1 block"></i>
+                                <span class="text-xs font-bold text-slate-700">Hill-Power AC</span>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-1">
+                            Spacious legroom, roof luggage carrier, and high ground clearance—recommended for family vacations, mountain expeditions, and long All-India outstation tours.
+                        </p>
+
+                        <div class="pt-4 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
+                            <button type="button" onclick="selectCarAndScroll('7-Seater SUV (Innova Crysta / Ertiga)')" class="flex-1 py-3 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs sm:text-sm transition text-center">
+                                Choose Date & Trip Type
+                            </button>
+                            <button type="button" onclick="quickBookCarOnWhatsApp('7-Seater SUV (Innova Crysta / Ertiga)')" class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-1.5 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Book 7-Seater</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================================
+         SERVICES & WHY CHOOSE US SECTION
+         ========================================================================= -->
+    <section id="services" class="py-20 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-gold-600 font-bold text-xs uppercase tracking-widest block mb-2">Why Travel With Us</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900">Reliable Cabs & Complete Tour Support</h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Vaihav Gusain Tour and Travels ensures safe highway & mountain driving, transparent fares, and on-time doorstep pickups.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-gold-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 shadow-sm">
+                        <i class="fa-solid fa-arrows-left-right"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-navy-900 mb-2">One-Way & Round-Trip Cabs</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Start from Delhi or Dehradun—book a One-Way drop or a multi-day Round Trip to any city across India.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-gold-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 shadow-sm">
+                        <i class="fa-solid fa-mountain"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-navy-900 mb-2">24/7 Delhi & Dehradun Airport Pickup</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        On-time transfers from New Delhi IGI Airport (T1/T2/T3) and Dehradun Jolly Grant Airport to any destination.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-gold-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 shadow-sm">
+                        <i class="fa-solid fa-plane-arrival"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-navy-900 mb-2">Custom All-India Tour Packages</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Need flights, hotels & cab together? We arrange complete family, corporate & honeymoon packages all over India.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-gold-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 shadow-sm">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-navy-900 mb-2">Transparent & Fair Pricing</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Clear per-km or lump-sum quotes shared upfront on WhatsApp with clear toll, state tax, and parking details.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-gold-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 shadow-sm">
+                        <i class="fa-solid fa-hotel"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-navy-900 mb-2">Custom Uttarakhand Tour Packages</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Need hotels + cab together? We arrange complete family and honeymoon packages across Uttarakhand.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-gold-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 shadow-sm">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-navy-900 mb-2">Instant WhatsApp Confirmation</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        No complicated forms or waiting—send your trip date and car choice on WhatsApp and get instant confirmation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         GALLERY / MOMENTS SECTION (4 EMPTY STYLED PHOTO SLOTS)
+         ========================================================================= -->
+    <section id="gallery" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-gold-600 font-bold text-xs uppercase tracking-widest block mb-2">Our Fleet & Journeys</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900">Photo Gallery</h2>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Gallery Slot 1 -->
+                <div class="h-64 rounded-2xl bg-white border border-slate-200 p-3 shadow-sm">
+                    <div class="w-full h-full rounded-xl bg-slate-100 border border-slate-200 overflow-hidden">
+                        <img src="5.jpeg"
+                            alt="Fleet Cab 1 - Sedan or SUV"
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x600/e2e8f0/334155?text=Cab+Photo+1';">
+                    </div>
+                </div>
+
+                <!-- Gallery Slot 2 -->
+                <div class="h-64 rounded-2xl bg-white border border-slate-200 p-3 shadow-sm">
+                     <div class="w-full h-full rounded-xl bg-slate-100 border border-slate-200 overflow-hidden">
+                        <img src="6.jpeg"
+                            alt="Fleet Cab 1 - Sedan or SUV"
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x600/e2e8f0/334155?text=Cab+Photo+1';">
+                    </div>
+                </div>
+
+                <!-- Gallery Slot 3 -->
+                <div class="h-64 rounded-2xl bg-white border border-slate-200 p-3 shadow-sm">
+                    <div class="w-full h-full rounded-xl bg-slate-100 border border-slate-200 overflow-hidden">
+                        <img src="3.jpeg"
+                            alt="Fleet Cab 1 - Sedan or SUV"
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x600/e2e8f0/334155?text=Cab+Photo+1';">
+                    </div>
+                </div>
+
+                <!-- Gallery Slot 4 -->
+                <div class="h-64 rounded-2xl bg-white border border-slate-200 p-3 shadow-sm">
+                    <div class="w-full h-full rounded-xl bg-slate-100 border border-slate-200 overflow-hidden">
+                        <img src="4.jpeg"
+                            alt="Fleet Cab 1 - Sedan or SUV"
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x600/e2e8f0/334155?text=Cab+Photo+1';">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         BOOKING FORM & CONTACT SECTION (ALL DETAILS SENT TO WHATSAPP)
+         ========================================================================= -->
+    <section id="contact" class="py-20 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold-400 font-bold text-xs uppercase tracking-widest block mb-2">Instant WhatsApp Booking</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold">Book Your Cab or Tour Package</h2>
+                <p class="text-slate-300 mt-3 text-sm sm:text-base">
+                    Choose One-Way or Round Trip, select your 5-Seater or 7-Seater car, pick your date, and send your booking directly to our WhatsApp.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                
+                <!-- =============================================================
+                     LEFT COLUMN: BUSINESS CONTACT DETAILS & MAP PLACEHOLDER
+                     [EDIT HERE]: Replace all contact details below with your own!
+                     ============================================================= -->
+             
+                  <div class="lg:col-span-5 bg-navy-800/90 backdrop-blur-sm border border-navy-700 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
+                    
+                    <div class="flex items-center gap-3.5 pb-5 border-b border-navy-700/80">
+                        <div class="bg-white rounded-xl p-1.5 shrink-0 shadow-sm">
+                            <img src="logo.jpeg" alt="The Vaibhav Gusain Tour & Travels" class="h-12 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/100x50/ffffff/0B1D3A?text=VG';">
+                        </div>
+                        <div>
+                            <div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[11px] font-semibold mb-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                24/7 Booking Desk Open
+                            </div>
+                            <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">The Vaibhav Gusain Tour & Travels</h3>
+                        </div>
+                    </div>
+
+                    <div class="space-y-5 text-sm">
+                        <div class="flex items-start gap-4 group">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 border border-navy-700 group-hover:border-gold-400/50 text-gold-400 flex items-center justify-center shrink-0 mt-0.5 transition">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">24/7 Call & WhatsApp</span>
+                                <p class="text-slate-100 font-semibold text-base mt-0.5">
+                                    <a href="tel:+918920727244" class="hover:text-gold-400 transition">+91 89207 27244</a>
+                                </p>
+                                <span class="text-xs text-slate-400 block mt-0.5">Instant fare quotes for Outstation & Airport pickups</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 group">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 border border-navy-700 group-hover:border-gold-400/50 text-gold-400 flex items-center justify-center shrink-0 mt-0.5 transition">
+                                <i class="fa-solid fa-envelope-open-text"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">Email for Custom Packages</span>
+                                <p class="text-slate-100 font-medium mt-0.5 break-all">
+                                    <a href="mailto:thevaibhavgusintravels@gmail.com" class="hover:text-gold-400 transition">thevaibhavgusintravels@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 group">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 border border-navy-700 group-hover:border-gold-400/50 text-gold-400 flex items-center justify-center shrink-0 mt-0.5 transition">
+                                <i class="fa-solid fa-route"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">Pickup & All-India Coverage</span>
+                                <p class="text-slate-200 mt-1 text-xs leading-relaxed">
+                                    <strong class="text-white">Primary Hubs:</strong> Delhi (NCR / IGI Airport) & Dehradun (City / Jolly Grant Airport).<br>
+                                    <strong class="text-white">Destinations:</strong> Uttarakhand, Himachal, J&K, Rajasthan, UP, Punjab, Goa, South & East India.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-navy-700/80 grid grid-cols-3 gap-2 text-center">
+                        <div class="bg-navy-900/70 rounded-xl p-2.5 border border-navy-700/60">
+                            <i class="fa-solid fa-shield-halved text-gold-400 text-sm mb-1"></i>
+                            <p class="text-[11px] font-semibold text-slate-200 leading-tight">Verified<br>Drivers</p>
+                        </div>
+                        <div class="bg-navy-900/70 rounded-xl p-2.5 border border-navy-700/60">
+                            <i class="fa-solid fa-car-side text-gold-400 text-sm mb-1"></i>
+                            <p class="text-[11px] font-semibold text-slate-200 leading-tight">Clean AC<br>Cabs</p>
+                        </div>
+                        <div class="bg-navy-900/70 rounded-xl p-2.5 border border-navy-700/60">
+                            <i class="fa-solid fa-indian-rupee-sign text-gold-400 text-sm mb-1"></i>
+                            <p class="text-[11px] font-semibold text-slate-200 leading-tight">Transparent<br>Billing</p>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/918920727244?text=Hi%20The%20Vaibhav%20Gusain%20Tour%20%26%20Travels%2C%20I%20have%20a%20quick%20cab%20enquiry." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-navy-950 border border-navy-600 text-slate-200 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+                        <span>Just want to ask a quick question? Chat directly</span>
+                    </a>
+                </div>
+
+                <!-- =============================================================
+                     RIGHT COLUMN: FULL CAB & TOUR BOOKING FORM -> WHATSAPP
+                     ============================================================= -->
+                <div class="lg:col-span-7 bg-white text-slate-800 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-2xl">
+                    <h3 class="font-display text-2xl font-bold text-navy-900 mb-1">Cab & Tour Booking Details</h3>
+                    <p class="text-sm text-slate-500 mb-6">Fill in your trip details below—everything will be sent directly to our WhatsApp.</p>
+
+                    <form id="contact-enquiry-form" novalidate class="space-y-5">
+                        
+                        <!-- Row 1: Trip Type (One-Way vs Round Trip) & Car Option (5-Seater vs 7-Seater) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Trip Type <span class="text-rose-500">*</span>
+                                </label>
+                                <div class="grid grid-cols-2 gap-2 p-1 rounded-xl bg-slate-100 border border-slate-200">
+                                    <button type="button" data-form-triptype="One-Way Trip" class="form-triptype-btn py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold bg-navy-900 text-white shadow-sm transition">
+                                        One-Way
+                                    </button>
+                                    <button type="button" data-form-triptype="Round Trip" class="form-triptype-btn py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-navy-900 transition">
+                                        Round Trip
+                                    </button>
+                                </div>
+                                <input type="hidden" id="enquiry-trip-type" value="One-Way Trip">
+                            </div>
+
+                            <div>
+                                <label for="enquiry-car" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Car Option (5 or 7 Seater) <span class="text-rose-500">*</span>
+                                </label>
+                                <select id="enquiry-car" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-gold-500">
+                                    <option value="5-Seater Sedan (Dzire / Etios)">5-Seater Sedan (Dzire / Etios)</option>
+                                    <option value="7-Seater SUV (Innova Crysta / Ertiga)">7-Seater SUV (Innova Crysta / Ertiga)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Source (Delhi or Dehradun) & Destination (All Over India) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="enquiry-pickup" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Source City (Delhi or Dehradun) <span class="text-rose-500">*</span>
+                                </label>
+                                <select id="enquiry-pickup" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-gold-500">
+                                    <option value="Delhi (Delhi NCR / IGI Airport)">Delhi (Delhi NCR / IGI Airport)</option>
+                                    <option value="Dehradun (City / Jolly Grant Airport)">Dehradun (City / Jolly Grant Airport)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="enquiry-destination" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Destination City (All Over India) <span class="text-rose-500">*</span>
+                                </label>
+                                <input type="text" id="enquiry-destination" list="india-cities" required placeholder="Type or choose any city in India..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-gold-500">
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Travel Date & Optional Return Date -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="enquiry-date" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Travel Date <span class="text-rose-500">*</span>
+                                </label>
+                                <input type="date" id="enquiry-date" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-gold-500">
+                            </div>
+
+                            <div id="return-date-wrapper" class="opacity-60 transition">
+                                <label for="enquiry-return-date" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Return Date <span id="return-date-badge" class="text-[10px] font-normal text-slate-400">(For Round Trip)</span>
+                                </label>
+                                <input type="date" id="enquiry-return-date" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-gold-500">
+                            </div>
+                        </div>
+
+                        <!-- Row 4: Customer Name & Phone Number -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="enquiry-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Your Full Name <span class="text-rose-500">*</span>
+                                </label>
+                                <input type="text" id="enquiry-name" required placeholder="e.g., Rohit Verma" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-gold-500">
+                            </div>
+
+                            <div>
+                                <label for="enquiry-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Mobile / WhatsApp Number <span class="text-rose-500">*</span>
+                                </label>
+                                <input type="tel" id="enquiry-phone" required placeholder="e.g., +91 89207 27244" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-gold-500">
+                            </div>
+                        </div>
+
+                        <!-- Row 5: Pickup Time / Notes -->
+                        <div>
+                            <label for="enquiry-message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                Pickup Time / Exact Address / Special Notes
+                            </label>
+                            <textarea id="enquiry-message" rows="2" placeholder="e.g., Morning 6:00 AM pickup from Sector 18 Noida, or need hotel + cab package..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-gold-500"></textarea>
+                        </div>
+
+                        <!-- Inline Validation Error Banner -->
+                        <div id="form-error-msg" class="hidden p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-medium"></div>
+
+                        <button type="submit" class="w-full py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm sm:text-base shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Send Booking Details on WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         FOOTER
+         ========================================================================= -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                
+                <!-- Brand Column with Uploaded Logo (1.jpeg) -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="h-12 w-auto rounded-xl bg-white p-1 shrink-0 overflow-hidden">
+                            <img src="logo.jpeg" alt="The Vaibhav Gusain Tour & Travels" class="h-10 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/100x50/ffffff/0B1D3A?text=VG';">
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-sm text-white tracking-tight block leading-snug">THE VAIBHAV GUSAIN</span>
+                            <span class="text-[10px] font-bold tracking-[0.14em] text-gold-400 uppercase block mt-0.5">Tour & Travels</span>
+                        </div>
+                    </div>
+                    <p class="text-xs leading-relaxed text-slate-400">
+                        Reliable 5-Seater Sedan & 7-Seater SUV cab rentals and tour packages from Delhi & Dehradun to destinations all over India.
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="#" data-whatsapp-chat aria-label="WhatsApp" class="w-9 h-9 rounded-lg bg-navy-900 hover:bg-emerald-600 hover:text-white flex items-center justify-center transition"><i class="fa-brands fa-whatsapp text-sm"></i></a>
+                        <a href="#contact" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-navy-900 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+                        <a href="#contact" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-navy-900 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-display font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm">
+                        <li><a href="#home" class="hover:text-gold-400 transition">Home</a></li>
+                        <li><a href="#fleet" class="hover:text-gold-400 transition">5-Seater & 7-Seater Cars</a></li>
+                        <li><a href="#routes" class="hover:text-gold-400 transition">All-India Destinations</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition">Our Services</a></li>
+                        <li><a href="#contact" class="hover:text-gold-400 transition">Book on WhatsApp</a></li>
+                    </ul>
+                </div>
+
+                <!-- Major Routes -->
+                <div>
+                    <h4 class="text-white font-display font-bold text-sm uppercase tracking-wider mb-4">Popular Sectors</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm">
+                        <li><a href="#routes" class="hover:text-gold-400 transition">Delhi &harr; Dehradun & Uttarakhand</a></li>
+                        <li><a href="#routes" class="hover:text-gold-400 transition">Delhi / Dehradun &rarr; Himachal & J&K</a></li>
+                        <li><a href="#routes" class="hover:text-gold-400 transition">Delhi / Dehradun &rarr; Rajasthan</a></li>
+                        <li><a href="#routes" class="hover:text-gold-400 transition">Delhi / Dehradun &rarr; UP & Punjab</a></li>
+                        <li><a href="#routes" class="hover:text-gold-400 transition">Pan-India Outstation Tours</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Summary -->
+                <div>
+                    <h4 class="text-white font-display font-bold text-sm uppercase tracking-wider mb-4">Contact Info</h4>
+                    <!-- [EDIT HERE] Footer Contact Info -->
+                    <ul class="space-y-3 text-xs sm:text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-gold-500 mt-1"></i>
+                            <span>Delhi & Dehradun Operations</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-gold-500"></i>
+                            <span>+91 89207 27244</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-envelope text-gold-500"></i>
+                            <span class="break-all">thevaibhavgusintravels@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="border-t border-navy-800/80 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 The Vaibhav Gusain Tour & Travels. All rights reserved.</p>
+                <p>Delhi & Dehradun to All-India Cab & Tour Services.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         COMPREHENSIVE ALL-INDIA CITIES DATALIST (250+ CITIES ACROSS EVERY STATE)
+         ========================================================================= -->
+    <datalist id="india-cities">
+        <!-- Uttarakhand -->
+        <option value="Dehradun, Uttarakhand">
+        <option value="Mussoorie, Uttarakhand">
+        <option value="Rishikesh, Uttarakhand">
+        <option value="Haridwar, Uttarakhand">
+        <option value="Nainital, Uttarakhand">
+        <option value="Bhimtal, Uttarakhand">
+        <option value="Kainchi Dham, Uttarakhand">
+        <option value="Jim Corbett (Ramnagar), Uttarakhand">
+        <option value="Almora, Uttarakhand">
+        <option value="Ranikhet, Uttarakhand">
+        <option value="Kausani, Uttarakhand">
+        <option value="Mukteshwar, Uttarakhand">
+        <option value="Auli, Uttarakhand">
+        <option value="Joshimath, Uttarakhand">
+        <option value="Kedarnath (Sonprayag / Guptkashi), Uttarakhand">
+        <option value="Badrinath, Uttarakhand">
+        <option value="Gangotri, Uttarakhand">
+        <option value="Yamunotri (Janki Chatti), Uttarakhand">
+        <option value="Uttarkashi, Uttarakhand">
+        <option value="Tehri / Kanatal / Dhanaulti, Uttarakhand">
+        <option value="Roorkee, Uttarakhand">
+        <option value="Haldwani / Kathgodam, Uttarakhand">
+        <option value="Rudrapur, Uttarakhand">
+        <option value="Kashipur, Uttarakhand">
+        <option value="Pithoragarh, Uttarakhand">
+        <option value="Munsiyari, Uttarakhand">
+        <option value="Chopta / Tungnath, Uttarakhand">
+        <option value="Lansdowne, Uttarakhand">
+        <option value="Pauri Garhwal, Uttarakhand">
+        <option value="Srinagar Garhwal, Uttarakhand">
+        <option value="Devprayag / Rudraprayag / Karnaprayag, Uttarakhand">
+        <!-- Delhi NCR -->
+        <option value="New Delhi / IGI Airport, Delhi">
+        <option value="Noida / Greater Noida, Uttar Pradesh">
+        <option value="Gurgaon (Gurugram), Haryana">
+        <option value="Faridabad, Haryana">
+        <option value="Ghaziabad, Uttar Pradesh">
+        <!-- Himachal Pradesh -->
+        <option value="Shimla, Himachal Pradesh">
+        <option value="Manali, Himachal Pradesh">
+        <option value="Kullu, Himachal Pradesh">
+        <option value="Kasol / Manikaran, Himachal Pradesh">
+        <option value="Dharamshala / McLeod Ganj, Himachal Pradesh">
+        <option value="Dalhousie / Khajjiar, Himachal Pradesh">
+        <option value="Kasauli, Himachal Pradesh">
+        <option value="Chail, Himachal Pradesh">
+        <option value="Spiti Valley / Kaza, Himachal Pradesh">
+        <option value="Kinnaur / Kalpa / Sangla, Himachal Pradesh">
+        <option value="Bir Billing, Himachal Pradesh">
+        <option value="Palampur, Himachal Pradesh">
+        <option value="Solan, Himachal Pradesh">
+        <option value="Mandi, Himachal Pradesh">
+        <option value="Chamba, Himachal Pradesh">
+        <option value="Una, Himachal Pradesh">
+        <option value="Hamirpur, Himachal Pradesh">
+        <option value="Bilaspur, Himachal Pradesh">
+        <!-- Jammu & Kashmir & Ladakh -->
+        <option value="Jammu, Jammu & Kashmir">
+        <option value="Katra (Vaishno Devi), Jammu & Kashmir">
+        <option value="Srinagar, Jammu & Kashmir">
+        <option value="Gulmarg, Jammu & Kashmir">
+        <option value="Pahalgam, Jammu & Kashmir">
+        <option value="Sonamarg, Jammu & Kashmir">
+        <option value="Patnitop, Jammu & Kashmir">
+        <option value="Leh, Ladakh">
+        <option value="Nubra Valley, Ladakh">
+        <option value="Pangong Lake, Ladakh">
+        <option value="Kargil, Ladakh">
+        <!-- Punjab & Chandigarh -->
+        <option value="Chandigarh">
+        <option value="Amritsar, Punjab">
+        <option value="Ludhiana, Punjab">
+        <option value="Jalandhar, Punjab">
+        <option value="Patiala, Punjab">
+        <option value="Mohali, Punjab">
+        <option value="Bathinda, Punjab">
+        <option value="Pathankot, Punjab">
+        <option value="Hoshiarpur, Punjab">
+        <option value="Moga, Punjab">
+        <option value="Ferozepur, Punjab">
+        <!-- Haryana -->
+        <option value="Ambala, Haryana">
+        <option value="Karnal, Haryana">
+        <option value="Panipat, Haryana">
+        <option value="Sonipat, Haryana">
+        <option value="Kurukshetra, Haryana">
+        <option value="Rohtak, Haryana">
+        <option value="Hisar, Haryana">
+        <option value="Sirsa, Haryana">
+        <option value="Yamunanagar, Haryana">
+        <option value="Panchkula, Haryana">
+        <option value="Rewari, Haryana">
+        <option value="Bhiwani, Haryana">
+        <!-- Uttar Pradesh -->
+        <option value="Agra, Uttar Pradesh">
+        <option value="Mathura / Vrindavan, Uttar Pradesh">
+        <option value="Lucknow, Uttar Pradesh">
+        <option value="Varanasi (Kashi), Uttar Pradesh">
+        <option value="Ayodhya, Uttar Pradesh">
+        <option value="Prayagraj (Allahabad), Uttar Pradesh">
+        <option value="Kanpur, Uttar Pradesh">
+        <option value="Meerut, Uttar Pradesh">
+        <option value="Bareilly, Uttar Pradesh">
+        <option value="Moradabad, Uttar Pradesh">
+        <option value="Saharanpur, Uttar Pradesh">
+        <option value="Muzaffarnagar, Uttar Pradesh">
+        <option value="Aligarh, Uttar Pradesh">
+        <option value="Gorakhpur, Uttar Pradesh">
+        <option value="Jhansi, Uttar Pradesh">
+        <option value="Rampur, Uttar Pradesh">
+        <option value="Bijnor, Uttar Pradesh">
+        <option value="Shahjahanpur, Uttar Pradesh">
+        <option value="Firozabad, Uttar Pradesh">
+        <!-- Rajasthan -->
+        <option value="Jaipur, Rajasthan">
+        <option value="Udaipur, Rajasthan">
+        <option value="Jodhpur, Rajasthan">
+        <option value="Jaisalmer, Rajasthan">
+        <option value="Bikaner, Rajasthan">
+        <option value="Ajmer / Pushkar, Rajasthan">
+        <option value="Mount Abu, Rajasthan">
+        <option value="Ranthambore (Sawai Madhopur), Rajasthan">
+        <option value="Khatu Shyam Ji / Sikar, Rajasthan">
+        <option value="Salasar Balaji / Churu, Rajasthan">
+        <option value="Kota, Rajasthan">
+        <option value="Alwar / Sariska, Rajasthan">
+        <option value="Bharatpur, Rajasthan">
+        <option value="Chittorgarh, Rajasthan">
+        <option value="Kumbhalgarh, Rajasthan">
+        <option value="Neemrana, Rajasthan">
+        <!-- Madhya Pradesh & Chhattisgarh -->
+        <option value="Bhopal, Madhya Pradesh">
+        <option value="Indore, Madhya Pradesh">
+        <option value="Ujjain (Mahakaleshwar), Madhya Pradesh">
+        <option value="Omkareshwar, Madhya Pradesh">
+        <option value="Gwalior, Madhya Pradesh">
+        <option value="Jabalpur, Madhya Pradesh">
+        <option value="Khajuraho, Madhya Pradesh">
+        <option value="Pachmarhi, Madhya Pradesh">
+        <option value="Orchha, Madhya Pradesh">
+        <option value="Sanchi, Madhya Pradesh">
+        <option value="Bandhavgarh / Kanha, Madhya Pradesh">
+        <option value="Raipur, Chhattisgarh">
+        <option value="Bilaspur, Chhattisgarh">
+        <option value="Jagdalpur, Chhattisgarh">
+        <!-- Gujarat, Daman & Diu -->
+        <option value="Ahmedabad, Gujarat">
+        <option value="Surat, Gujarat">
+        <option value="Vadodara, Gujarat">
+        <option value="Rajkot, Gujarat">
+        <option value="Dwarka, Gujarat">
+        <option value="Somnath, Gujarat">
+        <option value="Rann of Kutch (Bhuj), Gujarat">
+        <option value="Statue of Unity (Kevadia), Gujarat">
+        <option value="Gir National Park (Sasan Gir), Gujarat">
+        <option value="Gandhinagar, Gujarat">
+        <option value="Jamnagar, Gujarat">
+        <option value="Bhavnagar, Gujarat">
+        <option value="Daman & Diu">
+        <!-- Maharashtra & Goa -->
+        <option value="Mumbai, Maharashtra">
+        <option value="Pune, Maharashtra">
+        <option value="Nagpur, Maharashtra">
+        <option value="Nashik, Maharashtra">
+        <option value="Shirdi, Maharashtra">
+        <option value="Lonavala / Khandala, Maharashtra">
+        <option value="Mahabaleshwar, Maharashtra">
+        <option value="Aurangabad (Ajanta & Ellora), Maharashtra">
+        <option value="Kolhapur, Maharashtra">
+        <option value="Alibaug, Maharashtra">
+        <option value="North Goa (Calangute / Baga / Panaji), Goa">
+        <option value="South Goa (Colva / Palolem / Margao), Goa">
+        <!-- Karnataka -->
+        <option value="Bengaluru (Bangalore), Karnataka">
+        <option value="Mysuru (Mysore), Karnataka">
+        <option value="Coorg (Madikeri), Karnataka">
+        <option value="Ooty / Coonoor (via Karnataka/TN), Tamil Nadu">
+        <option value="Chikmagalur, Karnataka">
+        <option value="Hampi, Karnataka">
+        <option value="Mangaluru, Karnataka">
+        <option value="Udupi / Gokarna, Karnataka">
+        <option value="Hubballi / Dharwad, Karnataka">
+        <option value="Belagavi, Karnataka">
+        <!-- Kerala -->
+        <option value="Kochi (Cochin), Kerala">
+        <option value="Thiruvananthapuram, Kerala">
+        <option value="Munnar, Kerala">
+        <option value="Alleppey (Alappuzha), Kerala">
+        <option value="Thekkady, Kerala">
+        <option value="Wayanad, Kerala">
+        <option value="Kovalam, Kerala">
+        <option value="Kozhikode (Calicut), Kerala">
+        <option value="Thrissur, Kerala">
+        <!-- Tamil Nadu & Puducherry -->
+        <option value="Chennai, Tamil Nadu">
+        <option value="Coimbatore, Tamil Nadu">
+        <option value="Madurai, Tamil Nadu">
+        <option value="Rameswaram, Tamil Nadu">
+        <option value="Kanyakumari, Tamil Nadu">
+        <option value="Kodaikanal, Tamil Nadu">
+        <option value="Ooty (Udhagamandalam), Tamil Nadu">
+        <option value="Tiruchirappalli (Trichy), Tamil Nadu">
+        <option value="Salem, Tamil Nadu">
+        <option value="Vellore, Tamil Nadu">
+        <option value="Puducherry (Pondicherry)">
+        <!-- Telangana & Andhra Pradesh -->
+        <option value="Hyderabad, Telangana">
+        <option value="Warangal, Telangana">
+        <option value="Secunderabad, Telangana">
+        <option value="Visakhapatnam (Vizag), Andhra Pradesh">
+        <option value="Vijayawada, Andhra Pradesh">
+        <option value="Tirupati, Andhra Pradesh">
+        <option value="Amaravati, Andhra Pradesh">
+        <option value="Araku Valley, Andhra Pradesh">
+        <!-- West Bengal, Odisha, Bihar & Jharkhand -->
+        <option value="Kolkata, West Bengal">
+        <option value="Darjeeling, West Bengal">
+        <option value="Siliguri, West Bengal">
+        <option value="Kalimpong, West Bengal">
+        <option value="Digha, West Bengal">
+        <option value="Asansol / Durgapur, West Bengal">
+        <option value="Bhubaneswar, Odisha">
+        <option value="Puri, Odisha">
+        <option value="Konark, Odisha">
+        <option value="Cuttack, Odisha">
+        <option value="Patna, Bihar">
+        <option value="Gaya / Bodh Gaya, Bihar">
+        <option value="Rajgir / Nalanda, Bihar">
+        <option value="Muzaffarpur, Bihar">
+        <option value="Ranchi, Jharkhand">
+        <option value="Jamshedpur, Jharkhand">
+        <option value="Dhanbad, Jharkhand">
+        <option value="Deoghar (Baidyanath Dham), Jharkhand">
+        <!-- North-East India -->
+        <option value="Guwahati, Assam">
+        <option value="Kaziranga, Assam">
+        <option value="Shillong, Meghalaya">
+        <option value="Cherrapunji, Meghalaya">
+        <option value="Gangtok, Sikkim">
+        <option value="Pelling / Lachung, Sikkim">
+        <option value="Tawang, Arunachal Pradesh">
+        <option value="Itanagar, Arunachal Pradesh">
+        <option value="Imphal, Manipur">
+        <option value="Kohima, Nagaland">
+        <option value="Agartala, Tripura">
+        <option value="Aizawl, Mizoram">
+        <!-- Islands -->
+        <option value="Port Blair, Andaman & Nicobar Islands">
+        <option value="Lakshadweep">
+    </datalist>
+
+    <!-- =========================================================================
+         FLOATING WHATSAPP QUICK CHAT BUTTON
+         ========================================================================= -->
+    <a href="#" data-whatsapp-chat aria-label="Chat with The Vaibhav Gusain Tour & Travels on WhatsApp" class="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3.5 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="hidden sm:inline font-bold text-sm">WhatsApp Booking</span>
+    </a>
+
+    <!-- =========================================================================
+         CUSTOM CONFIRMATION MODAL (BACKUP IF POPUP BLOCKED)
+         ========================================================================= -->
+    <div id="confirmation-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl border border-slate-200 transform transition-all">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-5 text-3xl">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-navy-900 mb-2">Redirecting to WhatsApp</h3>
+            <p id="modal-summary-text" class="text-sm text-slate-600 leading-relaxed mb-6">
+                Opening WhatsApp with your booking details. If WhatsApp did not open automatically, click below.
+            </p>
+            <div class="space-y-3">
+                <a id="modal-whatsapp-fallback" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-md">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Open WhatsApp Now</span>
+                </a>
+                <button type="button" id="close-modal-btn" class="w-full py-3 px-6 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 font-bold text-sm transition">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         VANILLA JAVASCRIPT FOR WHATSAPP BOOKING REDIRECTS & INTERACTIVITY
+         ========================================================================= -->
+    <script>
+        // =========================================================================
+        // [EDIT HERE] WHATSAPP BUSINESS CONFIGURATION
+        // Replace with your WhatsApp business number including country code without '+'
+        // Example for India (+91 89207 27244): "918920727244"
+        // =========================================================================
+        const WHATSAPP_NUMBER = "918920727244"; // [EDIT HERE] Replace with your WhatsApp business number including country code without '+'
+        const AGENCY_NAME = "The Vaibhav Gusain Tour & Travels";
+
+        // Set default travel date to tomorrow on page load for convenience
+        window.addEventListener('DOMContentLoaded', () => {
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const yyyy = tomorrow.getFullYear();
+            const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+            const dd = String(tomorrow.getDate()).padStart(2, '0');
+            const formattedTomorrow = `${yyyy}-${mm}-${dd}`;
+
+            const heroDateInput = document.getElementById('hero-date');
+            const enquiryDateInput = document.getElementById('enquiry-date');
+            if (heroDateInput) {
+                heroDateInput.value = formattedTomorrow;
+                heroDateInput.min = formattedTomorrow;
+            }
+            if (enquiryDateInput) {
+                enquiryDateInput.value = formattedTomorrow;
+                enquiryDateInput.min = formattedTomorrow;
+            }
+        });
+
+        /**
+         * Opens WhatsApp with pre-filled structured text & displays fallback modal
+         */
+        function redirectToWhatsApp(messageText, showModal = true) {
+            const encodedMessage = encodeURIComponent(messageText);
+            const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+
+            if (showModal) {
+                const modal = document.getElementById('confirmation-modal');
+                const fallbackBtn = document.getElementById('modal-whatsapp-fallback');
+                fallbackBtn.href = whatsappUrl;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        // General WhatsApp Chat Links (Top bar, Footer, Floating Button)
+        document.querySelectorAll('[data-whatsapp-chat]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const greeting = `Hello *${AGENCY_NAME}*! I would like to enquire about a cab / tour booking from Delhi or Dehradun.`;
+                redirectToWhatsApp(greeting, false);
+            });
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Hero Trip Type Toggle (One-Way Trip vs Round Trip)
+        const heroTripBtns = document.querySelectorAll('.hero-triptype-btn');
+        const heroTripInput = document.getElementById('hero-trip-type');
+        heroTripBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                heroTripBtns.forEach(b => {
+                    b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                    b.classList.add('text-slate-600');
+                });
+                btn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+                btn.classList.remove('text-slate-600');
+                heroTripInput.value = btn.getAttribute('data-hero-triptype');
+            });
+        });
+
+        // Main Booking Form Trip Type Toggle (One-Way vs Round Trip)
+        const formTripBtns = document.querySelectorAll('.form-triptype-btn');
+        const formTripInput = document.getElementById('enquiry-trip-type');
+        const returnDateWrapper = document.getElementById('return-date-wrapper');
+        const returnDateBadge = document.getElementById('return-date-badge');
+
+        formTripBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                formTripBtns.forEach(b => {
+                    b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                    b.classList.add('text-slate-600');
+                });
+                btn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+                btn.classList.remove('text-slate-600');
+
+                const selectedType = btn.getAttribute('data-form-triptype');
+                formTripInput.value = selectedType;
+
+                if (selectedType === 'Round Trip') {
+                    returnDateWrapper.classList.remove('opacity-60');
+                    returnDateBadge.textContent = '(Recommended)';
+                } else {
+                    returnDateWrapper.classList.add('opacity-60');
+                    returnDateBadge.textContent = '(For Round Trip)';
+                }
+            });
+        });
+
+        // Route Category Filtering (All India / Uttarakhand & Himachal / North & Rajasthan / West, South & East India)
+        const filterButtons = document.querySelectorAll('.pkg-filter-btn');
+        const packageCards = document.querySelectorAll('.package-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                    b.classList.add('text-slate-700');
+                });
+                btn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+                btn.classList.remove('text-slate-700');
+
+                const selectedFilter = btn.getAttribute('data-filter');
+                packageCards.forEach(card => {
+                    const cardCategory = card.getAttribute('data-category');
+                    if (selectedFilter === 'all' || cardCategory === selectedFilter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Fleet Helpers: Select Car & Scroll to Form OR Quick Book on WhatsApp
+        function selectCarAndScroll(carLabel) {
+            const carDropdown = document.getElementById('enquiry-car');
+            for (let i = 0; i < carDropdown.options.length; i++) {
+                if (carDropdown.options[i].value === carLabel) {
+                    carDropdown.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function quickBookCarOnWhatsApp(carLabel) {
+            const travelDate = document.getElementById('hero-date').value || 'Not selected';
+            const sourceCity = document.getElementById('hero-pickup').value;
+            const message =
+`Hello *${AGENCY_NAME}*! I want to book a cab:
+
+*Source:* ${sourceCity}
+*Car Option:* ${carLabel}
+*Preferred Travel Date:* ${travelDate}
+
+Please share One-Way & Round-Trip fare details.`;
+
+            document.getElementById('modal-summary-text').innerHTML =
+                `Opening WhatsApp to book your <strong>${carLabel}</strong> from <strong>${sourceCity}</strong>.`;
+            redirectToWhatsApp(message, true);
+        }
+
+        // Route Card & City Finder Helpers: Select Destination & Scroll OR Quick Book on WhatsApp
+        function selectRouteForEnquiry(destinationValue) {
+            const destInput = document.getElementById('enquiry-destination');
+            destInput.value = destinationValue;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function bookSearchedCity() {
+            const searchedCity = document.getElementById('quick-city-finder').value.trim();
+            if (!searchedCity) {
+                document.getElementById('quick-city-finder').focus();
+                return;
+            }
+            const sourceCity = document.getElementById('hero-pickup').value;
+            const travelDate = document.getElementById('hero-date').value || 'Flexible';
+            const message =
+`Hello *${AGENCY_NAME}*! I would like to book a cab / tour:
+
+*Pickup Source:* ${sourceCity}
+*Destination City:* ${searchedCity}
+*Preferred Date:* ${travelDate}
+
+Please share rates for *5-Seater Sedan* and *7-Seater SUV* (One-Way & Round Trip).`;
+
+            document.getElementById('modal-summary-text').innerHTML =
+                `Opening WhatsApp with your enquiry from <strong>${sourceCity}</strong> to <strong>${searchedCity}</strong>.`;
+            redirectToWhatsApp(message, true);
+        }
+
+        function bookRouteOnWhatsApp(routeTitle) {
+            const travelDate = document.getElementById('hero-date').value || 'Flexible';
+            const sourceCity = document.getElementById('hero-pickup').value;
+            const message =
+`Hello *${AGENCY_NAME}*! I would like to book a cab for:
+
+*Pickup Source:* ${sourceCity}
+*Destination / Sector:* ${routeTitle}
+*Preferred Date:* ${travelDate}
+
+Please share rates for *5-Seater Sedan* and *7-Seater SUV* (One-Way & Round Trip).`;
+
+            document.getElementById('modal-summary-text').innerHTML =
+                `Opening WhatsApp with your enquiry for <strong>${routeTitle}</strong> from <strong>${sourceCity}</strong>.`;
+            redirectToWhatsApp(message, true);
+        }
+
+        // Hero Quick Booking Form Submission -> Sends Trip Type, Source (Delhi/Dehradun), All-India Destination, Car (5/7 Seater), Date to WhatsApp
+        document.getElementById('hero-search-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const tripType = document.getElementById('hero-trip-type').value;
+            const pickup = document.getElementById('hero-pickup').value;
+            const dest = document.getElementById('hero-destination').value.trim();
+            const car = document.getElementById('hero-car').value;
+            const date = document.getElementById('hero-date').value || 'Not specified';
+
+            if (!dest) {
+                document.getElementById('hero-destination').focus();
+                return;
+            }
+
+            const quickMessage =
+`Hello *${AGENCY_NAME}*! I want to book a cab:
+
+*Trip Type:* ${tripType}
+*Car Option:* ${car}
+*Pickup Source:* ${pickup}
+*Destination:* ${dest}
+*Travel Date:* ${date}
+
+Please confirm availability and best fare.`;
+
+            document.getElementById('modal-summary-text').innerHTML =
+                `Opening WhatsApp with your <strong>${tripType}</strong> booking from <strong>${pickup}</strong> to <strong>${dest}</strong> (${car}).`;
+            redirectToWhatsApp(quickMessage, true);
+        });
+
+        // Main Booking Form Submission -> Sends All Customer & Trip Details to WhatsApp
+        const contactForm = document.getElementById('contact-enquiry-form');
+        const errorBanner = document.getElementById('form-error-msg');
+        const modal = document.getElementById('confirmation-modal');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            errorBanner.classList.add('hidden');
+
+            const tripType = document.getElementById('enquiry-trip-type').value;
+            const carOption = document.getElementById('enquiry-car').value;
+            const pickup = document.getElementById('enquiry-pickup').value;
+            const destination = document.getElementById('enquiry-destination').value.trim();
+            const travelDate = document.getElementById('enquiry-date').value;
+            const returnDate = document.getElementById('enquiry-return-date').value;
+            const fullName = document.getElementById('enquiry-name').value.trim();
+            const phone = document.getElementById('enquiry-phone').value.trim();
+            const notes = document.getElementById('enquiry-message').value.trim() || 'None';
+
+            if (!fullName || !phone || !destination || !travelDate) {
+                errorBanner.textContent = 'Please fill in your Name, Mobile Number, Destination City, and Travel Date.';
+                errorBanner.classList.remove('hidden');
+                return;
+            }
+
+            const returnLine = (tripType === 'Round Trip' && returnDate)
+                ? `\n• *Return Date:* ${returnDate}`
+                : '';
+
+            const bookingMessage =
+`Hello *${AGENCY_NAME}*! New Cab / Tour Booking Request:
+
+*Trip Details:*
+• *Trip Type:* ${tripType}
+• *Car Option:* ${carOption}
+• *Pickup Source:* ${pickup}
+• *Destination:* ${destination}
+• *Travel Date:* ${travelDate}${returnLine}
+
+*Customer Details:*
+• *Name:* ${fullName}
+• *Phone:* ${phone}
+• *Pickup Address / Time / Notes:* ${notes}
+
+Please confirm booking and share the fare quote.`;
+
+            document.getElementById('modal-summary-text').innerHTML =
+                `Thank you, <strong>${fullName}</strong>! Your <strong>${tripType}</strong> booking (${carOption}) from <strong>${pickup}</strong> to <strong>${destination}</strong> on <strong>${travelDate}</strong> is ready on WhatsApp.`;
+            redirectToWhatsApp(bookingMessage, true);
+        });
+
+        closeModalBtn.addEventListener('click', () => {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        });
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        });
+    </script>
+</body>
+</html>
